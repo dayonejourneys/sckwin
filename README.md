@@ -18,6 +18,10 @@ Defaults are 1920, 1080, 60, display 0, and no app (whole display). The app name
 sckwin 1920 1080 60 0 Simulator | ffmpeg -f rawvideo -pix_fmt nv12 -s 1920x1080 -r 60 -i - ...
 ```
 
+## Notes
+
+**Minimized windows:** a minimized window sends no frames, so the picture in the goggles goes black while it is minimized. DayLink covers that black with a splash screen reminding the user to select the window. Restore the window and the picture comes back on its own.
+
 ## Build
 
 One file, no dependencies beyond the macOS SDK:
