@@ -38,6 +38,6 @@ sckwin is a fork of sckcap from suhocki's dji-goggles3-pc-display project, with 
 
 ## License
 
-Dual licensed. The original code from suhocki's sckcap and sckenc remains under the MIT License, copyright suhocki — see LICENSE. Modifications and additions by Brock Brown are under the PolyForm Noncommercial License 1.0.0 — see LICENSE-POLYFORM.md: free for any noncommercial use; commercial use requires Brock Brown's permission first.
+Dual licensed. The original code from suhocki's sckcap and sckenc remains under the MIT License, copyright suhocki — see LICENSE. Modifications and additions by Brock Brown are under the GNU Affero General Public License 3.0 — see LICENSE-AGPL.md: free to use, study, modify, and share, including commercially, as long as derivatives stay open under the same license.
 
-Versions of this repository published before December 10, 2026 were offered under the MIT License in full, and copies obtained under those terms keep them.
+Versions of this repository published before December 10, 2026 were offered under the MIT License in full, and copies obtained under those terms keep them. Copies published on December 10, 2026 carried the PolyForm Noncommercial License 1.0.0 for Brock Brown's parts, and copies obtained under those terms keep them too.
